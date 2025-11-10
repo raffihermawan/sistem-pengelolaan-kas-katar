@@ -1,0 +1,33 @@
+/* assets/css/style.css
+   Gaya kecil untuk aplikasi Sistem Kas Katar */
+body { background:#f8f9fa; }
+.card { box-shadow: 0 1px 2px rgba(0,0,0,0.05); }
+
+/* Sidebar styles */
+.sidebar {
+   min-height: 100vh;
+   padding-top: 1rem;
+   border-right: 1px solid rgba(0,0,0,0.05);
+}
+.sidebar .nav-link {
+   color: #333;
+}
+.sidebar .nav-link.active {
+   font-weight: 600;
+}
+.sidebar-sticky {
+   height: calc(100vh - 56px);
+   overflow-y: auto;
+}
+
+/* Navbar improvements */
+.navbar-brand { font-weight: 700; letter-spacing: 0.4px; }
+.navbar { box-shadow: 0 1px 2px rgba(0,0,0,0.06); }
+.navbar .nav-link { color: rgba(255,255,255,0.9); }
+.navbar .nav-link:hover { color: #fff; }
+
+/* Main content spacing for smaller screens */
+@media (max-width: 767.98px) {
+   .sidebar { display: none; }
+   main[class*="col-"] { padding-left: 1rem; padding-right: 1rem; }
+}
